@@ -16,3 +16,14 @@ The company is widely recognized for making modern YOLO models accessible throug
 
 Platform and ecosystem
 Ultralytics aims to reduce the complexity of building vision AI systems by integrating data preparation, cloud GPU training, experiment management, and deployment into a unified workflow. Models can be exported for a variety of hardware and inference runtimes, making the platform suitable for both edge devices and cloud deployments. 
+  If you're using Ultralytics YOLO, the best choice depends on your priorities and hardware. In general:
+
+YOLO11 is the recommended default for most new projects. Compared with YOLOv8, it improves accuracy while using fewer parameters and supports the full range of Ultralytics vision tasks (object detection, segmentation, classification, pose estimation, and oriented bounding boxes). 
+
+YOLO11n (Nano) is ideal for edge devices, Raspberry Pi, Jetson, and mobile deployments where speed and memory matter most.
+
+YOLO11s (Small) offers a good balance of speed and accuracy for many real-time applications.
+
+YOLO11m/L/X (Medium/Large/Extra Large) are better when accuracy is the top priority and you have a more powerful GPU.
+
+If you already have a production system built around YOLOv8, there's no urgent need to migrate unless you want the improved efficiency and accuracy that YOLO11 provides. 
