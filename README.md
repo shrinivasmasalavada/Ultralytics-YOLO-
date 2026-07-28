@@ -27,3 +27,19 @@ YOLO11s (Small) offers a good balance of speed and accuracy for many real-time a
 YOLO11m/L/X (Medium/Large/Extra Large) are better when accuracy is the top priority and you have a more powerful GPU.
 
 If you already have a production system built around YOLOv8, there's no urgent need to migrate unless you want the improved efficiency and accuracy that YOLO11 provides. 
+
+Is Ultralytics free for commercial use?
+
+Yes, but it depends on how you use it.
+
+Ultralytics offers its YOLO software under a dual-licensing model:
+
+AGPL-3.0 (free): You can use Ultralytics for commercial purposes if you fully comply with the AGPL-3.0 license, which generally means that if your application is a derivative work or you make it available over a network in ways covered by the license, you must make the corresponding source code available under the AGPL. 
+
+Enterprise License (paid): If you want to use Ultralytics YOLO in a proprietary, closed-source commercial product without AGPL obligations, Ultralytics requires you to purchase an Enterprise License. 
+
+So the short answer is:
+
+Yes, commercial use is possible under the free AGPL license if you comply with its terms.
+
+No, if you want to keep your commercial application closed source, you'll generally need an Enterprise License from Ultralytics. 
